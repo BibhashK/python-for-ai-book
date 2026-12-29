@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Files the examples create
+*.db
+notes.txt
+task.json
+sales.png
+
+# Reports from the setup and the live test
+setup_log.txt
+live_test_report.txt
