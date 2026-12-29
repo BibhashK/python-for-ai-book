@@ -1,0 +1,30 @@
+# The packages used in this repository.
+# Install them all with:   python -m pip install -r requirements.txt
+# Step by step help is in README.md, under "Run it on your computer".
+#
+# Parts 1 to 3 and part 9 need none of these. They use plain Python.
+
+# Data and machine learning (parts 4 and 5)
+numpy                # fast maths on many numbers
+pandas               # tables
+matplotlib           # charts
+scikit-learn         # machine learning models
+
+# AI services (parts 6 to 8)
+google-genai>=3      # talks to Google Gemini
+groq                 # talks to Groq
+pydantic>=2          # checks that data has the right shape
+python-dotenv        # reads your key from the .env file
+requests             # fetches data from the web
+
+# Apps and tests (part 8)
+streamlit            # web pages made with Python
+fastapi[standard]    # your own web API
+pytest               # runs the tests
+
+# Notebooks on your own computer
+jupyter
+
+# Optional: only for topics 50 and 51 with a Groq key. Large download.
+# Remove the # at the start of the next line, then install again.
+# sentence-transformers
