@@ -4,6 +4,8 @@
 
 All the code from **Python for AI: The Zero-Fluff Visual Playbook** by [Wandermindset](https://wandermindset.com). 68 topics and 5 projects, made for people who have never programmed.
 
+**Get the book:** [Python for AI on Gumroad](https://bibhash2.gumroad.com/l/python-for-ai), a 185-page PDF that explains every example here, one topic at a time. 14-day refund.
+
 **New here?** Open [Part 1 in Colab](https://colab.research.google.com/github/BibhashK/python-for-ai-book/blob/main/notebooks/part1_first_steps.ipynb) and press play on the first cell. Nothing to install, and no key needed until topic 43. Part 9 needs no key either.
 
 [Start in your browser](#start-in-your-browser) | [Bring your own key](#bring-your-own-key) | [Run it on your computer](#run-it-on-your-computer) | [Something went wrong](#something-went-wrong)
